@@ -1,0 +1,11 @@
+textarea {
+  /* Cho phép chỉ thay đổi kích thước theo chiều dọc */
+  resize: vertical; 
+  /* Hoặc không cho phép thay đổi kích thước */
+  /* resize: none; */ 
+  
+  /* Nếu bạn chỉ muốn tự động giãn chiều rộng: */
+  overflow: hidden; /* Ẩn thanh cuộn không mong muốn */
+  width: 100%; /* Đảm bảo nó chiếm đủ chiều rộng */
+  box-sizing: border-box; 
+}
